@@ -1,0 +1,21 @@
+# Tuning artifacts (user-generated, not part of the tool)
+llama_tuning_log.json
+llama_tuning_report.md
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.eggs/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
